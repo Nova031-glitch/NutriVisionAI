@@ -1,0 +1,7 @@
+{
+  "name": " NutriVision AI",
+  "description": "AI-powered food recognition and health impact analysis system using computer vision and OCR to provide personalized nutritional feedback.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

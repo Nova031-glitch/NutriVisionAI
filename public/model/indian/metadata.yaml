@@ -1,0 +1,35 @@
+description: Ultralytics best model trained on /content/dataset/data.yaml
+author: Ultralytics
+date: '2025-11-30T21:35:47.014969'
+version: 8.3.233
+license: AGPL-3.0 License (https://ultralytics.com/license)
+docs: https://docs.ultralytics.com
+stride: 32
+task: detect
+batch: 1
+imgsz:
+- 512
+- 512
+names:
+  0: biryani
+  1: chapati
+  2: gajar_ka_halwa
+  3: gulab_jamun
+  4: lassi
+  5: makki_di_roti_sarson_da_saag
+  6: modak
+  7: mysore_pak
+  8: naan
+  9: palak_paneer
+  10: paneer_butter_masala
+  11: rabri
+  12: ras_malai
+  13: rasgulla
+  14: sohan_halwa
+  15: unni_appam
+args:
+  batch: 1
+  half: false
+  int8: false
+  nms: false
+channels: 3
