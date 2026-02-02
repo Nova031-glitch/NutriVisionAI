@@ -1,20 +1,88 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+NutriVision AI is an AI-based food recognition and nutrition analysis system.
+The system identifies food items from images and provides nutritional insights to help users make healthier food choices.
 
-# Run and deploy your AI Studio app
+This project combines computer vision, machine learning, and basic health analysis to reduce manual food tracking and improve diet awareness.
 
-This contains everything you need to run your app locally.
+🎯 Objectives
 
-View your app in AI Studio: https://ai.studio/apps/drive/104aDVTjv7605191A7P9rtKyS1K7i_Asy
+Automatically recognize food items from images
 
-## Run Locally
+Analyze nutritional values of recognized food
 
-**Prerequisites:**  Node.js
+Provide health-related insights based on food intake
 
+Reduce manual effort in diet tracking
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Work in both offline and online environments
+
+🧠 Key Features
+
+📷 Image-based food recognition
+
+🧮 Nutrition analysis (calories, basic nutrients)
+
+🧑‍⚕️ Health-aware suggestions
+
+🌐 Offline + Online AI support
+
+🖥️ Simple and user-friendly interface
+
+🛠️ Technologies Used
+
+Programming Language: Python / JavaScript
+
+Frontend: HTML, CSS, JavaScript (Tailwind CSS)
+
+Backend: Flask / Node.js (if applicable)
+
+AI / ML:
+
+Convolutional Neural Networks (CNN)
+
+Image Classification Models
+
+Libraries & Tools:
+
+OpenCV
+
+TensorFlow / PyTorch
+
+NumPy, Pandas
+
+Development Tools:
+
+VS Code
+
+Git & GitHub
+
+⚙️ System Workflow
+
+User uploads or captures a food image
+
+Image is preprocessed
+
+AI model predicts the food category
+
+Nutrition data is fetched or calculated
+
+Health insights are displayed to the user
+
+📊 Results & Analysis
+
+Achieved high accuracy in recognizing common food items
+
+Offline model ensures functionality without internet
+
+Online model improves accuracy with real-time updates
+
+Reduces time and effort compared to manual diet tracking
+
+⚠️ Limitations
+
+Limited food dataset
+
+Accuracy depends on image quality
+
+Cannot detect mixed or complex dishes accurately
+
+Nutrition values are approximate, not medical-grade
