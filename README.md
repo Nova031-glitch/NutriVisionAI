@@ -1,88 +1,63 @@
-NutriVision AI is an AI-based food recognition and nutrition analysis system.
-The system identifies food items from images and provides nutritional insights to help users make healthier food choices.
+An intelligent nutrition analysis application that uses AI-powered image recognition to analyze food and provide detailed nutritional insights. This project combines machine learning models with a modern React frontend to deliver an accessible nutrition tracking experience.
 
-This project combines computer vision, machine learning, and basic health analysis to reduce manual food tracking and improve diet awareness.
+Features
+📸 Food Image Recognition – Upload photos to identify food items
+🧠 AI-Powered Analysis – Uses advanced AI models for intelligent meal analysis
+📊 Nutritional Insights – Get detailed breakdown of calories, macros, and nutrients
+🏃 Multi-Model Support – Uses Indian and UEC-100 food detection models
+💾 Offline Data Support – Access nutrition database without internet
+🎨 Modern UI – Clean, responsive interface with real-time feedback
 
-🎯 Objectives
+Tech Stack
+Frontend: React 19 + TypeScript
+Build Tool: Vite
+AI/ML: Google Gemini API
+UI Components: Lucide React Icons
+Visualization: Recharts
+Styling: CSS / Tailwind
 
-Automatically recognize food items from images
 
-Analyze nutritional values of recognized food
+Prerequisites
+Node.js (v18 or higher recommended)
+npm or yarn
+A valid Gemini API key
 
-Provide health-related insights based on food intake
+Installation
+Navigate to the project directory:
+cd nutrivision-ai
 
-Reduce manual effort in diet tracking
+Install dependencies:
+npm install
 
-Work in both offline and online environments
+Set up environment variables:
+Create or update the .env.local file in the root directory
+Add your Gemini API key:
+GEMINI_API_KEY=your_api_key_here
 
-🧠 Key Features
+Start the development server:
+npm run dev
 
-📷 Image-based food recognition
 
-🧮 Nutrition analysis (calories, basic nutrients)
+Open in your browser:
+The app will be available at http://localhost:5173 (or the URL shown in your terminal)
 
-🧑‍⚕️ Health-aware suggestions
+Available Scripts
+npm run dev – Start the development server with hot reload
+npm run build – Build the app for production
+npm run preview – Preview the production build locally
 
-🌐 Offline + Online AI support
 
-🖥️ Simple and user-friendly interface
+Project Structure
+src/
+├── components/       # React UI components
+├── services/         # API & database services
+├── types.ts          # TypeScript type definitions
+└── App.tsx           # Main application component
 
-🛠️ Technologies Used
+public/
+└── model/            # Pre-trained ML models
 
-Programming Language: Python / JavaScript
-
-Frontend: HTML, CSS, JavaScript (Tailwind CSS)
-
-Backend: Flask / Node.js (if applicable)
-
-AI / ML:
-
-Convolutional Neural Networks (CNN)
-
-Image Classification Models
-
-Libraries & Tools:
-
-OpenCV
-
-TensorFlow / PyTorch
-
-NumPy, Pandas
-
-Development Tools:
-
-VS Code
-
-Git & GitHub
-
-⚙️ System Workflow
-
-User uploads or captures a food image
-
-Image is preprocessed
-
-AI model predicts the food category
-
-Nutrition data is fetched or calculated
-
-Health insights are displayed to the user
-
-📊 Results & Analysis
-
-Achieved high accuracy in recognizing common food items
-
-Offline model ensures functionality without internet
-
-Online model improves accuracy with real-time updates
-
-Reduces time and effort compared to manual diet tracking
-
-⚠️ Limitations
-
-Limited food dataset
-
-Accuracy depends on image quality
-
-Cannot detect mixed or complex dishes accurately
-
-Nutrition values are approximate, not medical-grade
+Troubleshooting
+API Key Error? Make sure your .env.local file has the correct GEMINI_API_KEY
+Port Already in Use? Vite will automatically use the next available port
+Dependency Issues? Try running npm install again or use npm ci for a clean install
